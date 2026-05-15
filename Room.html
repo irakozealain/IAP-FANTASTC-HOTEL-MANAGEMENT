@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rooms and Rates</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eee;
+}
+
+/* HEADER */
+header {
+    background: #0b1f4b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 span {
+    color: orange;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+}
+nav a:hover{
+    color: greenyellow;
+}
+
+/* TITLE */
+.title {
+    text-align: center;
+    padding: 20px;
+    font-size: 40px;
+}
+
+/* ROOM CONTAINER */
+.rooms {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    width: 300px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    text-align: center;
+    overflow: hidden;
+}
+
+/* IMAGE */
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* ROOM TITLE */
+.room-name {
+    background: #0b1f4b;
+    color: white;
+    padding: 10px;
+    font-size: 20px;
+    margin-top: -5px;
+}
+
+/* STARS */
+.stars {
+    color: black;
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+/* PRICE + BUTTON */
+.bottom {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px;
+}
+
+.price {
+    color: red;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+button {
+    background: orange;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 16px;
+}
+nav .a {
+    color: rgb(108, 199, 16);
+}
+.footer{
+    color: aliceblue;
+    background: black;
+    padding: 15px;
+    text-align: center;
+}
+.footer{
+    color: aliceblue;
+    background: black;
+    padding: 15px;
+    text-align: center;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <marquee behavior="scroll" direction="left">
+    <h1>FANTASTIC <span>HOTEL MANAGEMENT SYSTEM</span></h1>
+    </marquee>
+    <nav>
+        <a href="Home.html">Home</a>
+        <a href="About us .html">About</a>
+        <a href="Gallery.html">Gallery</a>
+        <a href="Room.html">Room</a>
+        <a href="Contact us .html">Contact Us</a>
+        <a href="reservation.html">reservation</a>
+
+    </nav>
+</header>
+
+<div class="title">Rooms And Rates</div>
+
+<div class="rooms">
+    <div class="imgs">
+        <img src="2n.png" height="250" width="250">
+        <div class="room-name">Deluxe Room</div>
+        <div class="stars">★★★★★</div>
+        <div class="bottom">
+            <div class="price">$300</div>
+            <button>Book Now</button>
+        </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="card">
+        <img src="4P.png" height="250" width="250">
+        <div class="room-name">Deluxe Room</div>
+        <div class="stars">★★★★☆</div>
+        <div class="bottom">
+            <div class="price">$250</div>
+            <button>Book Now</button>
+        </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="card">
+        <img src="12.png.jpg" height="240px" width="250">
+        <div class="room-name">Deluxe Room</div>
+        <div class="stars">★★★☆☆</div>
+        <div class="bottom">
+            <div class="price">$200</div>
+            <button>Book Now</button>
+
+        </div>
+    </div>
+
+</div>
+<div class="footer">
+<p>&copy;Copy right FANTASTIC Hotel 2026</p>
+</div>
+</body>
+</html>

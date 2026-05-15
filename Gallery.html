@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Fantastic Hotel</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.header{
+    background:#1e3fa0;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.header span{
+    color:orange;
+}
+
+/* NAVBAR */
+.nav{
+    background:#0b1f5b;
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    padding:15px;
+}
+
+.nav a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+}
+
+.nav a:hover{
+    color:orange;
+}
+
+/* TITLE */
+.title{
+    text-align:center;
+    font-size:50px;
+    color:#0b1f5b;
+    margin:20px 0;
+}
+
+/* GALLERY */
+.gallery{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:10px;
+    padding:20px;
+}
+
+.gallery img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:5px;
+    transition:0.3s;
+}
+
+.gallery img:hover{ 
+    transform:scale(1.05);
+}
+
+.footer{
+    color:aliceblue;
+    background: rgb(28, 210, 18);
+    padding: 15px;
+    text-align: center;
+}
+</style>
+
+</head>
+<body>
+
+<div class="header">
+    <marquee behavior="scroll" direction="left">
+    <h1>FANTASTIC <span>HOTEL MANAGEMENT SYSTEM</span></h1>
+    </marquee>
+</div>
+
+<div class="nav">
+    <a href="Home.html">Home</a>
+    <a href="About us .html">About</a>
+    <a href="Gallery.html">Gallery</a>
+    <a href="Room.html">Room</a>
+   <a href="Contact us .html">contact us</a> 
+    <a href="reservation.html">reservation</a>
+</div>
+
+<h1 class="title">Our Gallery</h1>
+
+<div class="gallery">
+    <img class="img1" src="5b.png.jpg">
+    <img src="0a.png">
+    <img src="13.png">
+    <img src="0p.png">
+    <img src="6P.png">
+    <img src="4P.png">
+   
+</div>
+</div>
+
+</div>
+ <div class="footer">
+<p>&copy;Copy right FANTASTIC Hotel 2026</p>
+</div>
+
+</body>
+</html>

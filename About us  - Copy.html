@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fantastic Hotel</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+header {
+    background: #0b1f4b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+header h1 span {
+    color: rgb(246, 139, 8);
+}
+
+/* NAVIGATION */
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: rgb(157, 210, 10);
+}
+
+/* ABOUT SECTION */
+.about {
+    text-align: center;
+    padding: 40px;
+    background: #ddd;
+}
+
+.about h2 {
+    font-size: 40px;
+}
+
+.about p {
+    font-size: 18px;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* SERVICES */
+.services {
+    text-align: center;
+    padding: 20px;
+}
+
+.services h3 {
+    font-size: 28px;
+    color: white;
+    background: gray;
+    padding: 10px;
+}
+
+.service-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.service-box {
+    width: 40%;
+    text-align: left;
+}
+
+.service-box h4 {
+    font-size: 22px;
+}
+
+.service-box ul {
+    list-style: none;
+    padding: 0;
+}
+
+.service-box ul li {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+.service-box ul li::before {
+    content: "✔ ";
+    color: orange;
+}
+
+/* IMAGE */
+.image {
+    width: 100%;
+}
+
+.image img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+.footer{
+    color: aliceblue;
+    background: black;
+    padding: 15px;
+    text-align: center;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <marquee behevior="scroll" direction="left">
+    <h1>FANTASTIC <span>HOTEL MANAGEMENT SYSTEM</span></h1>
+    </marquee>
+    <nav>
+        <a href="Home.html">Home</a>
+        <a href="About us .html">About</a>
+        <a href="Gallery.html">Gallery</a>
+        <a href="Room.html">Room</a>
+        <a href="Contact us .html">Contact Us</a>
+        <a href="reservation.html">reservation</a>
+    </nav>
+</header>
+
+<section class="about.html">
+    <h2>About us</h2>
+    <p>
+        “My Hotel, Rooms, Delicious breakfast, foods and beverages pool,
+        for themselves and show my guest everything he needs to know.”
+    </p>
+</section>
+
+<section class="services">
+    <h3>Our services</h3>
+
+    <div class="service-container">
+
+        <div class="service-box">
+            <h4>24 Hours Restaurant</h4>
+            <ul>
+                <li>24 hours room service</li>
+                <li>24-hour Concierge service</li>
+            </ul>
+        </div>
+
+        <div class="service-box">
+            <h4>Stay First, Pay After!</h4>
+            <ul>
+                <li>Decorated room</li>
+                <li>Proper air conditioned</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<div class="image">
+    <img src="4P.png" alt="hotel">
+     <div class="footer">
+<p>&copy;Copy Right FANTASTIC Hotel 2026</p>
+</div>
+
+</div>
+
+</body>
+</html>

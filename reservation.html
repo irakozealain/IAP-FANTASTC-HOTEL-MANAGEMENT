@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reservation Form</title>
+
+<style>
+    /* HEADER */
+header {
+    background: #0b1f4b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+header h1 span {
+    color: orange;
+}
+
+/* NAVIGATION */
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: rgb(15, 186, 66);
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eee;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    background: #fff;
+    padding: 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+/* layout */
+.form-wrapper {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* cards */
+.card {
+    flex: 1;
+    border: 2px solid #0b1f5b;
+    border-radius: 40px;
+    padding: -3px;
+}
+
+.card h2 {
+    background: #0b1f5b;
+    color: white;
+    padding: 25px;
+    border-radius: 40px 40px 0px 0px;
+    width: 9000pxs;
+    text-align: center;
+    position: relative;
+    bottom: 24px;
+}
+
+/* form fields */
+.form-group {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+}
+
+.form-group label {
+    width: 45%;
+}
+
+.form-group input,
+.form-group select {
+    width: 50%;
+    padding: 5px;
+}
+
+/* radio */
+.radio-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* bottom section */
+.bottom {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+button {
+    background: #0b1f5b;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: orange;
+}
+.footer{
+    color: aliceblue;
+    background: black;
+    padding: 15px;
+    text-align: center;
+}
+</style>
+
+</head>
+
+<body>
+    <header>
+        <marquee behavior="scale" direction="left">
+    <h1>FANTASTIC <span>HOTEL MANAGEMENT SYSTEM</span></h1>
+    </marquee>
+    <nav>
+        <a href="Home.html">Home</a>
+        <a href="About us .html">About</a>
+        <a href="Gallery.html">Gallery</a>
+        <a href="Room.html">Room</a>
+        <a href="Contact us .html">Contact Us</a>
+        <a href="reservation.html">reservation</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h1>RESERVATION</h1>
+
+    <div class="form-wrapper">
+
+        
+        <div class="card">
+            <h2>PERSONAL INFORMATION</h2>
+
+            <div class="form-group">
+                <label>Title</label>
+                <select>
+                    <option>Mr</option>
+                    <option>Mrs</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>First Name</label>
+                <input type="text">
+            </div>
+
+            <div class="form-group">
+                <label>Last Name</label>
+                <input type="text">
+            </div>
+
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email">
+            </div>
+
+            <div class="form-group">
+                <label>Nationality</label>
+                <div class="radio-group">
+                    <input type="radio" name="nation.html"> Rwanda
+                    <input type="radio" name="nation.html"> Other
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Passport Country</label>
+                <select>
+                    <option>Rwanda</option>
+                    <option>Tanzania</option>
+                    <option>Uganda</option>
+                    <option>Kenya</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Phone Number</label>
+                <input type="text">
+            </div>
+        </div>
+
+        <!-- Reservation Info -->
+        <div class="card">
+            <h2>RESERVATION INFORMATION</h2>
+
+            <div class="form-group">
+                <label>Type of Room</label>
+                <select>
+                    <option>Single</option>
+                    <option>Double</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Bedding Type</label>
+                <select>
+                    <option>King</option>
+                    <option>Queen</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>No of Rooms</label>
+                <input type="number">
+            </div>
+
+            <div class="form-group">
+                <label>Meal Type</label>
+                <select>
+                    <option>Breakfast</option>
+                    <option>Full Board</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Check-In</label>
+                <input type="date">
+            </div>
+
+            <div class="form-group">
+                <label>Check-Out</label>
+                <input type="date">
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Bottom -->
+    <div class="bottom">
+        <label>Payment Mode</label>
+        <select>
+            <option>Cash</option>
+            <option>Card</option>
+        </select>
+
+        <button>Submit</button>
+       <a href=></a>
+    </div>
+
+</div>
+<div class="footer">
+<p>&copy;Copy right FANTASTIC Hotel 2026</p>
+</div>
+
+</body>
+</html>
